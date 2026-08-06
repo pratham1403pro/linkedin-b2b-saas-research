@@ -1,10 +1,10 @@
 # LinkedIn B2B SaaS Research
 
-A curated research repository on LinkedIn organic content strategy for B2B SaaS — built as part of a technical assignment for 100Hires.
+A curated research repository on LinkedIn organic content strategy for B2B SaaS, built as part of a technical assignment for 100Hires.
 
 ## What This Is
 
-This repo contains content collected from 10 practitioners who actively use LinkedIn to grow B2B SaaS businesses. The goal was to find high-signal sources — people with real results, not just people who write about marketing.
+This repo contains content collected from 10 practitioners who actively use LinkedIn to grow B2B SaaS businesses. The goal was to find high-signal sources - people with real results, not just people who write about marketing.
 
 ## Topic
 
@@ -14,12 +14,13 @@ This repo contains content collected from 10 practitioners who actively use Link
 
 The biggest risk with this kind of research is ending up with generic, obvious picks. To avoid that, I cross-referenced 5 different "top LinkedIn experts" lists from Google and excluded anyone who appeared on 2 or more of them. What remained were practitioners who actually build in public, share real numbers, and have documented results.
 
-Each person was then verified individually — are they still active, do they have original frameworks, and do their results actually come from LinkedIn content specifically?
+Each person was then verified individually - are they still active, do they have original frameworks, and do their results actually come from LinkedIn content specifically?
 
 ## What I Collected
 
-- **LinkedIn posts** — 3 posts per expert, collected manually. LinkedIn blocks scrapers so this was done by hand. Posts were selected based on relevance to B2B SaaS content strategy.
-- **YouTube transcripts** — 2 videos per expert, collected using the YouTube Data API v3 to fetch video links and Supadata API to extract transcripts.
+- **LinkedIn posts** - 3 posts per expert, collected manually. LinkedIn blocks scrapers so this was done by hand. Posts were selected based on relevance to B2B SaaS content strategy.
+- **YouTube transcripts** - 2 videos per expert, collected using the YouTube Data API v3 to fetch video links and Supadata API to extract transcripts.
+- **Playbook** - A full SOP built from the research, including cited recommendations, expert disagreements, rejected ideas, and original analysis.
 
 ## Repo Structure
 
@@ -30,13 +31,14 @@ Each person was then verified individually — are they still active, do they ha
     └── other/
         ├── methodology.md          # How experts were selected and content collected
         └── fetch_transcripts.py    # Python script used to collect YouTube transcripts
+    playbook.md                     # Full playbook with recommendations, disagreements, and original analysis
 
 ## Tools Used
 
-- YouTube Data API v3 — to fetch recent video links by channel ID
-- Supadata API — to extract clean transcripts from YouTube videos
-- Python (requests, os) — to automate transcript collection
-- GitHub — to organize and version the research
+- YouTube Data API v3 - to fetch recent video links by channel ID
+- Supadata API - to extract clean transcripts from YouTube videos
+- Python (requests, os) - to automate transcript collection
+- GitHub - to organize and version the research
 
 ## Experts Covered
 
